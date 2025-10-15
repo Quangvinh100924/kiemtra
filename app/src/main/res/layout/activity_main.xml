@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    tools:context=".MainActivity">
+
+
+    <EditText
+        android:id="@+id/edutWeight"
+        android:layout_width="269dp"
+        android:layout_height="wrap_content"
+        android:hint="Nhap can nang (kg)"
+        android:inputType="numberDecimal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="66dp">
+
+    </EditText>
+
+    <EditText
+        android:id="@+id/editHeight"
+        android:layout_width="248dp"
+        android:layout_height="83dp"
+        android:hint="Nhap chieu ca ( cm )"
+        android:inputType="numberDecimal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="167dp">
+
+    </EditText>
+
+    <Button
+        android:id="@+id/btnCalculation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tinh BMI"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="0dp"
+        tools:layout_editor_absoluteY="427dp">
+
+    </Button>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
